@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 cosas que amo de ti</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>100 cosas que amo de ti</h1>
+
+  <div class="rueda-wrap">
+    <div class="puntero"></div>
+    <canvas id="rueda" aria-label="Ruleta con 100 cosas que amo de ti"></canvas>
+    <div class="centro" id="centro">♥</div>
+  </div>
+
+  <button id="btn" type="button">Girar</button>
+
+  <div class="razon oculta" id="razon" aria-live="polite">
+    <div class="n" id="n"></div>
+    <div class="t" id="t"></div>
+  </div>
+</main>
+
+
+<!-- Carta especial: aparece solo cuando sale la 100 -->
+<div class="especial" id="especial" hidden>
+  <div class="rayos"></div>
+  <div class="chispas" id="chispas"></div>
+  <div class="carta">
+    <div class="carta-eti">La cosa número</div>
+    <div class="carta-n">100</div>
+    <div class="carta-t" id="carta-t"></div>
+    <div class="carta-cerrar">Toca para cerrar</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
